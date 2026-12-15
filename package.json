@@ -3,11 +3,26 @@
   "version": "0.1.0",
   "description": "Scan a repository and write a self-contained HTML report of its size, languages, technologies, packages, dependencies, tests, and unused code.",
   "type": "module",
+  "bin": {
+    "yf-techstack": "./bin/yf-techstack.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "LICENSE",
+    "README.md"
+  ],
   "engines": {
     "node": ">=22.12"
   },
   "scripts": {
-    "test": "node --test"
+    "test": "node --test test/*.test.js"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": {
+    "@specfy/stack-analyser": "1.27.6",
+    "knip": "5.74.0",
+    "simple-icons": "16.41.0",
+    "test-inventory": "0.16.0"
+  }
 }
