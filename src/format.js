@@ -12,6 +12,10 @@ export function formatInt(value) {
   return neg ? `-${grouped}` : grouped;
 }
 
+export function countNoun(count, singular, plural = `${singular}s`) {
+  return `${formatInt(count)} ${Number(count) === 1 ? singular : plural}`;
+}
+
 export function formatCocomo(raw) {
   if (raw == null) return null;
   const digits = String(raw).replace(/\D/g, "");
