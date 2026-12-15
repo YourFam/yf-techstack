@@ -1,5 +1,5 @@
 {
-  "name": "yf-techstack",
+  "name": "@yourfam/yf-techstack",
   "version": "0.1.0",
   "description": "Scan a repository and write a self-contained HTML report of its size, languages, technologies, packages, dependencies, tests, and unused code.",
   "type": "module",
@@ -16,9 +16,33 @@
     "node": ">=22.12"
   },
   "scripts": {
-    "test": "node --test test/*.test.js"
+    "test": "node --test test/*.test.js",
+    "yf-techstack": "node ./bin/yf-techstack.js"
+  },
+  "keywords": [
+    "cli",
+    "tech-stack",
+    "scc",
+    "knip",
+    "report"
+  ],
+  "author": {
+    "name": "YourFam",
+    "email": "kamal@yourfam.co",
+    "url": "https://github.com/YourFam"
   },
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YourFam/yf-techstack.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YourFam/yf-techstack/issues"
+  },
+  "homepage": "https://github.com/YourFam/yf-techstack#readme",
+  "publishConfig": {
+    "access": "public"
+  },
   "dependencies": {
     "@specfy/stack-analyser": "1.27.6",
     "knip": "5.74.0",
