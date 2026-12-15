@@ -1,0 +1,13 @@
+{
+  "name": "yf-techstack",
+  "version": "0.1.0",
+  "description": "Scan a repository and write a self-contained HTML report of its size, languages, technologies, packages, dependencies, tests, and unused code.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
