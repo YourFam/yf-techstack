@@ -7,6 +7,7 @@ import { isReadableDirectory, prepareOutputDir } from "./output.js";
 import { renderPage } from "./page.js";
 import { runScan } from "./run-scan.js";
 import { scanExitCode, summaryText } from "./summary.js";
+import { PACKAGE_VERSION } from "./versions.js";
 
 export async function main(argv, io = {}) {
   const stdout = io.stdout ?? process.stdout;
@@ -20,6 +21,10 @@ export async function main(argv, io = {}) {
   if (args.error) {
     write(args.error);
     return 1;
+  }
+  if (args.version) {
+    write(`${PACKAGE_VERSION}\n`);
+    return 0;
   }
   if (args.help) {
     write(usage());

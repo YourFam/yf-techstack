@@ -1,3 +1,8 @@
+import { createRequire } from "node:module";
+
+const require = createRequire(import.meta.url);
+
+export const PACKAGE_VERSION = require("../package.json").version;
 export const SCC_VERSION = "4.1.0";
 export const STACK_ANALYSER_VERSION = "1.27.6";
 export const TEST_INVENTORY_VERSION = "0.16.0";

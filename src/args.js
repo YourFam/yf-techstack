@@ -12,6 +12,8 @@ export function usage() {
     "--no-overwrite   Write into yf-techstack/ddmmyyyyhhmmss/ instead of replacing files.",
     "--summary        Print the short console view. Do not write files.",
     "--yes, -y        When --path is omitted, scan the current directory without asking.",
+    "--help, -h       Show this help.",
+    "--version, -V    Print the version.",
     "",
   ].join("\n");
 }
@@ -19,6 +21,7 @@ export function usage() {
 export function parseArgs(argv) {
   const out = {
     help: false,
+    version: false,
     path: undefined,
     summary: false,
     yes: false,
@@ -30,6 +33,10 @@ export function parseArgs(argv) {
     const arg = argv[i];
     if (arg === "--help" || arg === "-h") {
       out.help = true;
+      continue;
+    }
+    if (arg === "--version" || arg === "-V") {
+      out.version = true;
       continue;
     }
     if (arg === "--summary") {

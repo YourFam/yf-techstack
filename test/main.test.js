@@ -27,6 +27,18 @@ function okResult() {
   };
 }
 
+test("--version prints the package version and does not scan", async () => {
+  const out = capture();
+  let called = false;
+  const code = await main(["--version"], {
+    stdout: out.stdout,
+    runScan: async () => { called = true; return okResult(); },
+  });
+  assert.equal(code, 0);
+  assert.equal(called, false);
+  assert.equal(out.text(), "0.1.1\n");
+});
+
 test("a missing directory writes nothing", async () => {
   const out = capture();
   let called = false;

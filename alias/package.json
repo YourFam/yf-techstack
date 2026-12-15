@@ -1,6 +1,6 @@
 {
   "name": "yf-techstack",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Unscoped alias of @yourfam/yf-techstack — scan a repository and write a self-contained HTML report",
   "type": "module",
   "bin": {
@@ -39,6 +39,6 @@
     "access": "public"
   },
   "dependencies": {
-    "@yourfam/yf-techstack": "0.1.0"
+    "@yourfam/yf-techstack": "0.1.1"
   }
 }

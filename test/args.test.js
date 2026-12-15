@@ -11,6 +11,12 @@ test("parses the documented flags", () => {
   assert.equal(args.yes, true);
 });
 
+test("accepts --version and -V", () => {
+  assert.equal(parseArgs(["--version"]).version, true);
+  assert.equal(parseArgs(["-V"]).version, true);
+  assert.equal(parseArgs(["--version"]).error, undefined);
+});
+
 test("accepts --path= and --yes", () => {
   const args = parseArgs(["--path=D:\\Build\\monorepo", "--yes"]);
   assert.equal(args.path, "D:\\Build\\monorepo");
